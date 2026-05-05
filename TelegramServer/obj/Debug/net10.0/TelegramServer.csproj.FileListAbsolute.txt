@@ -1,0 +1,14 @@
+/Users/samadli_666/RiderProjects/TelegramServer/TelegramServer/bin/Debug/net10.0/TelegramServer
+/Users/samadli_666/RiderProjects/TelegramServer/TelegramServer/bin/Debug/net10.0/TelegramServer.deps.json
+/Users/samadli_666/RiderProjects/TelegramServer/TelegramServer/bin/Debug/net10.0/TelegramServer.runtimeconfig.json
+/Users/samadli_666/RiderProjects/TelegramServer/TelegramServer/bin/Debug/net10.0/TelegramServer.dll
+/Users/samadli_666/RiderProjects/TelegramServer/TelegramServer/bin/Debug/net10.0/TelegramServer.pdb
+/Users/samadli_666/RiderProjects/TelegramServer/TelegramServer/obj/Debug/net10.0/TelegramServer.GeneratedMSBuildEditorConfig.editorconfig
+/Users/samadli_666/RiderProjects/TelegramServer/TelegramServer/obj/Debug/net10.0/TelegramServer.AssemblyInfoInputs.cache
+/Users/samadli_666/RiderProjects/TelegramServer/TelegramServer/obj/Debug/net10.0/TelegramServer.AssemblyInfo.cs
+/Users/samadli_666/RiderProjects/TelegramServer/TelegramServer/obj/Debug/net10.0/TelegramServer.csproj.CoreCompileInputs.cache
+/Users/samadli_666/RiderProjects/TelegramServer/TelegramServer/obj/Debug/net10.0/TelegramServer.dll
+/Users/samadli_666/RiderProjects/TelegramServer/TelegramServer/obj/Debug/net10.0/refint/TelegramServer.dll
+/Users/samadli_666/RiderProjects/TelegramServer/TelegramServer/obj/Debug/net10.0/TelegramServer.pdb
+/Users/samadli_666/RiderProjects/TelegramServer/TelegramServer/obj/Debug/net10.0/TelegramServer.genruntimeconfig.cache
+/Users/samadli_666/RiderProjects/TelegramServer/TelegramServer/obj/Debug/net10.0/ref/TelegramServer.dll
